@@ -1,5 +1,9 @@
 # App Kit for web apps
 
+> **This kit has moved.** It is now developed in [App Kit](https://github.com/OscarLawrence/app-kit), in
+> [`kits/pwa`](https://github.com/OscarLawrence/app-kit/tree/main/kits/pwa), with its full history. This repository is
+> archived and stays available for existing links and releases.
+
 A small starter for installable web apps that keep their data on the device. No account, no server, no
 tracking, and no request to anyone else. It comes with one example, a list of notes, which exercises everything
 below. A new app starts as a copy of this repository.
